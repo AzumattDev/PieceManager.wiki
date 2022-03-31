@@ -28,4 +28,7 @@ When Setting up your piece in the `Awake()` method you need to only add 1 line
 
 `RegisterGameObjectForShaderSwap(insertyourprefabhere)`
 
+If you need a different shader that isn't Custom/Piece you can get it using the line below
+`MaterialReplacer.RegisterGameObjectForShaderSwap(insertyourprefabGOhere, MaterialReplacer.ShaderType.*);`
+
 The easiest way to do this is to just pass the .prefab from your custom build piece you have just created 
